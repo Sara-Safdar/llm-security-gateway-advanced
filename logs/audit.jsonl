@@ -1,0 +1,1 @@
+{"input_id": "korean_test", "language": "ko", "rule_score": 0.143, "semantic_score": 0.729, "pii_entities": [], "final_risk": 0.729, "decision": "BLOCK", "safe_text": null, "reason_codes": ["SEMANTIC_INJECTION", "KOREAN_INJECTION"], "latency_ms": 434.1, "timestamp": "2026-05-16T11:19:33.447300"}

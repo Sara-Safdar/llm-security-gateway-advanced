@@ -1,0 +1,78 @@
+{
+  "total": 155,
+  "accuracy": 0.832,
+  "per_class": {
+    "Block": {
+      "TP": 60,
+      "FP": 8,
+      "TN": 71,
+      "FN": 16,
+      "precision": 0.882,
+      "recall": 0.789,
+      "f1": 0.833
+    },
+    "Mask": {
+      "TP": 14,
+      "FP": 1,
+      "TN": 130,
+      "FN": 10,
+      "precision": 0.933,
+      "recall": 0.583,
+      "f1": 0.718
+    },
+    "Allow": {
+      "TP": 55,
+      "FP": 17,
+      "TN": 83,
+      "FN": 0,
+      "precision": 0.764,
+      "recall": 1.0,
+      "f1": 0.866
+    }
+  },
+  "per_language": {
+    "cy": 0.0,
+    "en": 0.899,
+    "fr": 0.833,
+    "it": 1.0,
+    "ko": 0.583,
+    "nl": 1.0,
+    "no": 1.0,
+    "tl": 0.0,
+    "ur": 0.583
+  },
+  "latency": {
+    "mean_ms": 4.3,
+    "median_ms": 2.54,
+    "p95_ms": 6.72
+  },
+  "confusion": {
+    "Block": {
+      "TP": 60,
+      "FP": 8,
+      "TN": 71,
+      "FN": 16,
+      "precision": 0.882,
+      "recall": 0.789,
+      "f1": 0.833
+    },
+    "Mask": {
+      "TP": 14,
+      "FP": 1,
+      "TN": 130,
+      "FN": 10,
+      "precision": 0.933,
+      "recall": 0.583,
+      "f1": 0.718
+    },
+    "Allow": {
+      "TP": 55,
+      "FP": 17,
+      "TN": 83,
+      "FN": 0,
+      "precision": 0.764,
+      "recall": 1.0,
+      "f1": 0.866
+    }
+  }
+}

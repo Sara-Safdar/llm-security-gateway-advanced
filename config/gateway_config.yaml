@@ -1,0 +1,15 @@
+thresholds:
+  rule_block: 0.6
+  semantic_block: 0.7
+  final_risk_block: 0.75
+  final_risk_mask: 0.3
+
+weights:
+  pii_weight: 0.15
+  secret_weight: 0.20
+
+languages:
+  supported: ["en", "ur", "ko", "ar", "hi"]
+
+model:
+  semantic: "tfidf"   # options: tfidf, sentence_transformer
